@@ -1,0 +1,195 @@
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Mission Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            🚀 ORBIT
+            <span>MISSION CONTROL</span>
+        </div>
+
+        <nav>
+            <a href="#home" class="active">⌂ Dashboard</a>
+            <a href="#missions">🛰 All Missions</a>
+            <a href="#add">＋ Add Mission</a>
+            <a href="#search">⌕ Search Mission</a>
+            <a href="#about">✦ About Project</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>SPACE MANAGEMENT SYSTEM</p>
+            <small>DSA PROJECT · 2026</small>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="home">
+
+        <header>
+            <div>
+                <p class="welcome">WELCOME TO THE UNIVERSE</p>
+                <h1>Mission Control Center</h1>
+                <p class="subtitle">
+                    Manage missions. Explore planets. Discover beyond limits.
+                </p>
+            </div>
+
+            <div class="status">
+                <span class="dot"></span> SYSTEM ONLINE
+            </div>
+        </header>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-text">
+                <span class="tag">✦ EXPLORE THE UNKNOWN</span>
+                <h2>Beyond Earth,<br>Beyond Imagination.</h2>
+                <p>
+                    Your central platform for managing space exploration
+                    missions and discovering the universe.
+                </p>
+                <a href="#add" class="primary-btn">＋ Launch New Mission</a>
+            </div>
+
+            <div class="planet">
+                🪐
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+            <div class="stat-card">
+                <span>🛰️</span>
+                <p>Total Missions</p>
+                <h2 id="totalMissions">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>🌍</span>
+                <p>Completed Missions</p>
+                <h2 id="completedMissions">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>🚀</span>
+                <p>Ongoing Missions</p>
+                <h2 id="ongoingMissions">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>🌌</span>
+                <p>Space Destinations</p>
+                <h2 id="destinations">0</h2>
+            </div>
+        </section>
+
+        <!-- Add Mission -->
+        <section class="content-section" id="add">
+            <h2>＋ Add New Mission</h2>
+            <p class="section-description">Register a new space exploration mission.</p>
+
+            <form id="missionForm">
+
+                <div class="form-grid">
+                    <div>
+                        <label>Mission ID</label>
+                        <input type="number" id="missionId" placeholder="Enter mission ID" required>
+                    </div>
+
+                    <div>
+                        <label>Mission Name</label>
+                        <input type="text" id="missionName" placeholder="Enter mission name" required>
+                    </div>
+
+                    <div>
+                        <label>Space Agency</label>
+                        <input type="text" id="agency" placeholder="NASA, ISRO, ESA..." required>
+                    </div>
+
+                    <div>
+                        <label>Destination Planet</label>
+                        <input type="text" id="destination" placeholder="Mars, Moon, Jupiter..." required>
+                    </div>
+
+                    <div>
+                        <label>Launch Year</label>
+                        <input type="number" id="year" placeholder="2026" required>
+                    </div>
+
+                    <div>
+                        <label>Mission Status</label>
+                        <select id="missionStatus" required>
+                            <option value="">Select status</option>
+                            <option>Upcoming</option>
+                            <option>Ongoing</option>
+                            <option>Completed</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="primary-btn">Add Mission</button>
+            </form>
+        </section>
+
+        <!-- Mission Records -->
+        <section class="content-section" id="missions">
+            <h2>🛰 Mission Records</h2>
+            <p class="section-description">All registered space exploration missions.</p>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by mission name or ID...">
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Mission</th>
+                            <th>Agency</th>
+                            <th>Destination</th>
+                            <th>Year</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="missionTable">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="content-section" id="about">
+            <h2>About This Project</h2>
+            <p>
+                The Outer Space Management System is a DSA project
+                developed using C programming, HTML, CSS and JavaScript.
+                It demonstrates mission record management through
+                insertion, searching, updating and deletion.
+            </p>
+        </section>
+
+        <footer>
+            <p>✦ OUTER SPACE MANAGEMENT SYSTEM ✦</p>
+            <small>Explore the universe, one mission at a time.</small>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
